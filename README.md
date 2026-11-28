@@ -61,19 +61,25 @@ High-value entries analysts should know about — these came from takedowns, lea
 
 ---
 
-## 💝 Support/OpenBot
+## 🗄️ Legacy / Historical
 
-If this resource helps you in your security response work, consider supporting OpenBot:
+These entries were in earlier versions of this list but are now superseded or the original hosts are dead.
 
-<a href="https://opencode.chat"><img src="https://img.shields.io/badge/Read%20Docs-Donate-blue?style=for-the-badge" al
+| Ransomware Name | Status | Notes |
+|-----------------|--------|-------|
+| **CryptoLocker** | Defunct | Original gang's keys were distributed via decryptcryptolocker.com (now offline) |
+| **Locker** | Removed | Original entry pointed to a personal Google Drive file — untrustworthy long-term host |
+| **Operation Global III** | No known decryptor | Original entry was a discussion forum thread, not a tool |
+| **CryptoTorLocker2015** | No known public tool | Check No More Ransom / ID Ransomware for current status |
 
-ter="Read Docs"></a>
+---
+
+<a href="https://github.com/tapsin/Ransomware-decryption-tools" target="_blank">
+  <img src="https://img.shields.io/badge/Stars-💙-ff6f00?style=for-the-badge&logo=github&logoColor=white" alt="Star on GitHub">
+</a>
 <a href="https://twitter.com/intent/tweet?text=I%20just%20used%20a%20great%20security%20resource%20and%20it%20helped%20me">
-   <img src="https://img.shields.io/badge/Tweet%20Thank%20You-1DA1F2?style=for-the-badge&label=Tweet" alt="Tweet">
+  <img src="https://img.shields.io/badge/Tweet%20Thank%20You-1DA1F2?style=for-the-badge&label=Tweet" alt="Tweet">
 </a>
-<a href="https://github.com/openbot">
-   <img src="https://img.shields.io/badge/GitHub-Stargaze-ff6f00?style=for-the-badge&logo=github&logoColor=white" alt="Star on GitHub">
-</a>
-<a href="https://opensearch.opensearch.org">
-   <img src="https://img.shields.io/badge/Open%20Search-Support-yellow?style=for-the-badge" alt="Support OpenSearch">
+<a href="https://github.com/tapsin/Ransomware-decryption-tools/stargazers" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-Stargaze-ff6f00?style=for-the-badge&logo=github&logoColor=white" alt="Star on GitHub">
 </a>
