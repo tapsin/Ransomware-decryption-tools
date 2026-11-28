@@ -74,10 +74,6 @@ These entries were in earlier versions of this list but are now superseded or th
 
 ---
 
-## 📣 Support
-
-If this resource helps you in your security response work, please consider supporting us:
-
-[![Stargaze](https://img.shields.io/badge/Stargaze-💙-ff6f00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tapsin/Ransomware-decryption-tools/stargazers)
-[![Tweet](https://img.shields.io/badge/Tweet-Thank%20You-1DA1F2?style=for-the-badge&label=Tweet)](https://twitter.com/intent/tweet?text=I%20just%20used%20a%20great%20security%20resource%20from%20Ransomware%20Decryption%20Tools)
+[![Star This Repo](https://img.shields.io/badge/Star-This-Repo-blue?style=for-the-badge)](https://github.com/tapsin/Ransomware-decryption-tools/stargazers)
+[![Tweet](https://img.shields.io/badge/Tweet-Thank%20You-1DA1F2?style=for-the-badge)](https://twitter.com/intent/tweet?text=I%20just%20used%20a%20great%20security%20resource)
 [![Donate](https://img.shields.io/badge/Donate-OpenBot-yellow?style=for-the-badge)](https://opencode.chat)
