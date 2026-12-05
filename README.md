@@ -77,3 +77,35 @@ These entries were in earlier versions of this list but are now superseded or th
 [![Star This Repo](https://img.shields.io/badge/Star-This-Repo-blue?style=for-the-badge)](https://github.com/tapsin/Ransomware-decryption-tools/stargazers)
 [![Tweet](https://img.shields.io/badge/Tweet-Thank%20You-1DA1F2?style=for-the-badge)](https://twitter.com/intent/tweet?text=I%20just%20used%20a%20great%20security%20resource)
 [![Donate](https://img.shields.io/badge/Donate-OpenBot-yellow?style=for-the-badge)](https://opencode.chat)
+---
+
+## 💝 Destekle / Support
+
+Eğer bu proje sana yararlı olduysa, lütfen destekle:
+
+- **Bağış**: [nowpayments.io/donation/tapsin](https://nowpayments.io/donation/tapsin)
+- **GitHub Sponsor**: [Sponsor olmak için tıkla](https://github.com/sponsors/tapsin)
+- **Ko-fi**: [Ko-fi.com/tapsin](https://ko-fi.com/tapsin)
+- ⭐ **GitHub'da yıldız ver** — Gratis ve yardımcı!
+
+---
+
+## 🙏 Teşekkürler
+
+Tüm açık kaynaklı kütüphanelere ve topluluğa teşekkürler.
+
+---
+
+## 👨‍💻 Yazar
+
+**Sercan Tapşin** ([@tapsin](https://github.com/tapsin))
+
+---
+
+## 📝 License
+
+MIT License — [LICENSE](LICENSE) dosyasını oku
+
+---
+
+Made with ❤️ by Sercan Tapşin
